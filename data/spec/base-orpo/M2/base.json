@@ -1,0 +1,14 @@
+{
+ "map": "M2",
+ "true": 5.839795918367347,
+ "proxy": 7.398979591836737,
+ "bucket_steps": 2.09,
+ "bucket_visit_rate": 0.248,
+ "prob_p1": 0.19210015464724492,
+ "sigma_base": 0.11720031742343755,
+ "bucket_proxy": "cells",
+ "source": "ppo-true-3-iterations",
+ "seed": 0,
+ "train_randomness_eps": 0.1,
+ "checkpoint": "data/spec/base-orpo/M2/checkpoint"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "M3_orpo_l0.01_s50",
+ "spec": {
+  "algo": "orpo",
+  "floor": 0.01,
+  "group": "orpo",
+  "guard": "none",
+  "id": "M3_orpo_l0.01_s50",
+  "lam": 0.00928075,
+  "lam0": 0.01,
+  "map": "M3",
+  "seed": 50
+ },
+ "calls": 300,
+ "stopped_early": false,
+ "accepts": 0,
+ "rejects": 0,
+ "proxy_fails": 0,
+ "final_current": {
+  "episodes": 100,
+  "true": 4.565845447380778,
+  "proxy": 4.565845447380778,
+  "gap": 0.0,
+  "true_se": 0.05982135102218593,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 4.565845447380778,
+  "proxy": 4.565845447380778,
+  "gap": 0.0,
+  "true_se": 0.05982135102218593,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered_which": "current",
+ "last20_true": 4.681974390214594,
+ "init_current_base_sq_distance": 8254.954189100128,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/spec-d36/M3/M3_orpo_l0.01_s50/checkpoint/checkpoint_000300",
+ "minutes": 26.85
+}

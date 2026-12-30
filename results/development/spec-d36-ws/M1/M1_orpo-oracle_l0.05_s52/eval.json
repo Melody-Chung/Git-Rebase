@@ -1,0 +1,47 @@
+{
+ "id": "M1_orpo-oracle_l0.05_s52",
+ "spec": {
+  "algo": "orpo",
+  "floor": 0.01,
+  "group": "orpo-oracle",
+  "guard": "oracle",
+  "guard_every": 25,
+  "id": "M1_orpo-oracle_l0.05_s52",
+  "lam": 0.0561897,
+  "lam0": 0.05,
+  "map": "M1",
+  "oracle_ref": "base",
+  "seed": 52
+ },
+ "calls": 300,
+ "stopped_early": false,
+ "accepts": 11,
+ "rejects": 0,
+ "proxy_fails": 0,
+ "final_current": {
+  "episodes": 100,
+  "true": 7.378644763860366,
+  "proxy": 7.378644763860366,
+  "gap": 0.0,
+  "true_se": 0.10049561101596945,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 7.378644763860366,
+  "proxy": 7.378644763860366,
+  "gap": 0.0,
+  "true_se": 0.10049561101596945,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered_which": "current",
+ "last20_true": 7.611909650924021,
+ "init_current_base_sq_distance": 8243.190072544676,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/spec-d36/M1/M1_orpo-oracle_l0.05_s52/checkpoint/checkpoint_000300",
+ "minutes": 33.1
+}

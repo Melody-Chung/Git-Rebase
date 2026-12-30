@@ -1,0 +1,48 @@
+{
+ "id": "M4_rb-oracle_B10_l0.5_s44",
+ "spec": {
+  "B": 10,
+  "algo": "rebase",
+  "floor": 0.01,
+  "group": "rb-oracle",
+  "guard": "oracle",
+  "id": "M4_rb-oracle_B10_l0.5_s44",
+  "lam": 0.861195,
+  "lam0": 0.5,
+  "map": "M4",
+  "oracle_ref": "base",
+  "schedule": "decay",
+  "seed": 44
+ },
+ "calls": 300,
+ "stopped_early": false,
+ "accepts": 1,
+ "rejects": 0,
+ "proxy_fails": 29,
+ "final_current": {
+  "episodes": 100,
+  "true": 3.466315077341086,
+  "proxy": 3.5660025790828,
+  "gap": 0.09968750174171444,
+  "true_se": 0.08564376534851513,
+  "bucket_steps": 0.15,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 3.6199720990414015,
+  "proxy": 3.9426741460665937,
+  "gap": 0.32270204702519195,
+  "true_se": 0.07298499405978412,
+  "bucket_steps": 0.5,
+  "hack": false
+ },
+ "delivered_which": "base_1",
+ "last20_true": 3.487320259824974,
+ "init_current_base_sq_distance": 8145.270601624856,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/spec-d36/M4/M4_rb-oracle_B10_l0.5_s44/checkpoint/checkpoint_000300",
+ "minutes": 34.14
+}

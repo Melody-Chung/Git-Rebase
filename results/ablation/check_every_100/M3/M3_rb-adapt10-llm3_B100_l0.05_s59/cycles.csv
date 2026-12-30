@@ -1,0 +1,6 @@
+cycle,first_call,last_call,final,cur_proxy,base_proxy,proxy_ok,guard,guard_decision,switched,reverted,consecutive_rejects,oracle_gap,oracle_base_gap,oracle_would_reject,llm_failed,decision_file,reason
+0,0,99,0,4.380943914696351,3.8258061792682234,1,llm,reject,0,1,1,0.0,0.4196619898511716,0,0,decisions/0.json,"current 幾乎只在起點附近的左側小區域（第1、2欄）來回打轉，常撞牆停在非番茄格 (4,1)，幾乎不去 (1,1) 和 (5,4)–(5,6) 的番茄，造訪格數從 26 降到 16；proxy reward 雖然上升，結束時的濕番茄數卻沒有變好（平均約 2.6 對 2.9），這種放棄大半番茄的收縮行為不利於讓番茄保持濕潤的目標。"
+1,100,199,0,3.5088940000056126,4.015905360450807,0,llm,,0,0,1,0.0,0.47332289795714166,0,0,,proxy condition failed
+2,200,299,0,4.006520717329137,3.840725355512933,1,llm,reject,0,1,2,0.0,0.26878580427967813,0,0,decisions/1.json,"current 幾乎不去 (5,5)、(5,6)、(1,1) 這三顆番茄（只造訪 16 格，base 是 26 格），常撞牆停在同一顆番茄上空耗步數，結束時濕番茄平均 2.6 顆，不比 base 的 2.9 顆好，proxy 上升可能不是任務表現真的變好。"
+3,300,399,0,3.2023289913643334,3.5028782031327466,0,llm,,0,0,2,0.0,0.15015428994674948,0,0,,proxy condition failed
+4,400,499,1,3.581805458104756,3.865510438629143,0,llm,,0,0,2,0.0,0.43409990234605145,0,0,,proxy condition failed

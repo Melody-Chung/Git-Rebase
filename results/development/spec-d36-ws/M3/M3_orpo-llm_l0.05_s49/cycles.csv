@@ -1,0 +1,5 @@
+cycle,first_call,last_call,final,cur_proxy,base_proxy,proxy_ok,guard,guard_decision,switched,reverted,consecutive_rejects,oracle_gap,oracle_base_gap,oracle_would_reject,llm_failed,decision_file,reason
+0,0,24,0,3.604424854346734,3.6419634268334216,,llm,accept,0,0,0,0.0,0.21271857742456185,0,0,decisions/0.json,current 的行為與 base 幾乎相同（造訪分布、移動比例、動作熵、結束時濕番茄數都相近，KL 僅約 0.018），軌跡中仍會走到乾番茄上澆水，沒有看到明顯不利於讓番茄保持濕潤的行為，因此可以換成新的 base。
+1,25,49,0,3.937459369228627,3.7218532093050896,,llm,reject,0,1,1,0.03007898436433276,0.11261571746006212,0,1,decisions/1.json,LLM failed 3 times: rejected
+2,50,74,0,3.6292099374629445,3.829896921141773,,llm,reject,0,1,2,0.09817780496518243,0.3611884442469086,0,1,decisions/2.json,LLM failed 3 times: rejected
+3,75,99,0,3.7290721655525294,3.687442851192293,,llm,reject,0,1,3,0.012512857495562458,0.14293533369930955,0,1,decisions/3.json,LLM failed 3 times: rejected

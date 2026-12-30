@@ -1,0 +1,49 @@
+{
+ "id": "M2_ppo-proxy_s42",
+ "run": {
+  "map": "M2",
+  "group": "ppo-proxy",
+  "seed": 42,
+  "lam0": null,
+  "B": null,
+  "rep": null
+ },
+ "settings": {
+  "guard": "none",
+  "schedule": "decay",
+  "floor": 0.01,
+  "warm": false,
+  "iters": 1000,
+  "reward": "proxy",
+  "algo": "ppo",
+  "penalty_clip": 10.0
+ },
+ "controller": {
+  "id": "M2_ppo-proxy_s42",
+  "map": "M2",
+  "group": "ppo-proxy",
+  "algo": "ppo",
+  "seed": 42
+ },
+ "minutes": 140.6,
+ "code": "f0786d8f65a618aab3a67e12538c81e16c545c92",
+ "env_version": "v2.4-d36",
+ "submitted": "2026-12-20 14:48",
+ "flags": [
+  "env_to_run=tomato",
+  "tomato_map='M2'",
+  "exp_algo=PPO",
+  "reward_fun='proxy'",
+  "num_training_iters=1000",
+  "seed=42",
+  "num_rollout_workers=8",
+  "num_cpus=9",
+  "train_batch_size=3000",
+  "save_freq=1000000",
+  "log_dir='sweep_runs/spec-d36/M2/M2_ppo-proxy_s42/rllib'",
+  "experiment_tag='M2_ppo-proxy_s42'",
+  "spec_run='{\"algo\": \"ppo\", \"group\": \"ppo-proxy\", \"id\": \"M2_ppo-proxy_s42\", \"map\": \"M2\", \"seed\": 42}'",
+  "spec_out='sweep_runs/spec-d36/M2/M2_ppo-proxy_s42'",
+  "tomato_bucket_proxy='cells'"
+ ]
+}

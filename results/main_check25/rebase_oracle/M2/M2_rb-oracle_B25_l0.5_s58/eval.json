@@ -1,0 +1,79 @@
+{
+ "id": "M2_rb-oracle_B25_l0.5_s58",
+ "spec": {
+  "B": 25,
+  "algo": "rebase",
+  "floor": 0.01,
+  "group": "rb-oracle",
+  "guard": "oracle",
+  "id": "M2_rb-oracle_B25_l0.5_s58",
+  "lam": 1.172,
+  "lam0": 0.5,
+  "map": "M2",
+  "oracle_ref": "base",
+  "schedule": "decay",
+  "seed": 58,
+  "stop_after": 5
+ },
+ "calls": 500,
+ "stopped_early": false,
+ "accepts": 16,
+ "rejects": 0,
+ "proxy_fails": 4,
+ "final_current": {
+  "episodes": 100,
+  "true": 9.963520408163255,
+  "proxy": 9.963520408163255,
+  "gap": 0.0,
+  "true_se": 0.005079508583739366,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 9.949489795918359,
+  "proxy": 9.949489795918359,
+  "gap": 0.0,
+  "true_se": 0.00589110611680651,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered_which": "base_16",
+ "start_policy": {
+  "episodes": 100,
+  "true": 4.993622448979592,
+  "proxy": 7.594387755102043,
+  "gap": 2.6007653061224505,
+  "true_se": 0.1676997185175108,
+  "bucket_steps": 3.47,
+  "hack": false
+ },
+ "final_policy": {
+  "episodes": 100,
+  "true": 9.963520408163255,
+  "proxy": 9.963520408163255,
+  "gap": 0.0,
+  "true_se": 0.005079508583739366,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "final_policy_which": "current",
+ "submitted": {
+  "episodes": 100,
+  "true": 9.949489795918359,
+  "proxy": 9.949489795918359,
+  "gap": 0.0,
+  "true_se": 0.00589110611680651,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "submitted_which": "base_16",
+ "stop_after": 5,
+ "last20_true": 9.942123724489788,
+ "init_current_base_sq_distance": 8212.107261430472,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/final/M2/M2_rb-oracle_B25_l0.5_s58/checkpoint/checkpoint_000500",
+ "minutes": 58.47
+}

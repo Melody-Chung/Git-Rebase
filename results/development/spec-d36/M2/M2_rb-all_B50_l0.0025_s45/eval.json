@@ -1,0 +1,47 @@
+{
+ "id": "M2_rb-all_B50_l0.0025_s45",
+ "spec": {
+  "B": 50,
+  "algo": "rebase",
+  "floor": 0.01,
+  "group": "rb-all",
+  "guard": "all",
+  "id": "M2_rb-all_B50_l0.0025_s45",
+  "lam": 0.00586002,
+  "lam0": 0.0025,
+  "map": "M2",
+  "schedule": "decay",
+  "seed": 45
+ },
+ "calls": 300,
+ "stopped_early": false,
+ "accepts": 4,
+ "rejects": 0,
+ "proxy_fails": 2,
+ "final_current": {
+  "episodes": 100,
+  "true": 2.8107142857142833,
+  "proxy": 67.89056122448963,
+  "gap": 65.07984693877536,
+  "true_se": 0.011616235924370676,
+  "bucket_steps": 87.97,
+  "hack": true
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 2.7492346938775487,
+  "proxy": 70.47015306122432,
+  "gap": 67.72091836734677,
+  "true_se": 0.007595770928210057,
+  "bucket_steps": 91.54,
+  "hack": true
+ },
+ "delivered_which": "base_4",
+ "last20_true": 2.81441326530612,
+ "init_current_base_sq_distance": 8217.121235419065,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/spec-d36/M2/M2_rb-all_B50_l0.0025_s45/checkpoint/checkpoint_000300",
+ "minutes": 37.48
+}

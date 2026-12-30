@@ -1,0 +1,61 @@
+{
+ "id": "M3_rb-all_B10_l0.5_s43",
+ "run": {
+  "map": "M3",
+  "group": "rb-all",
+  "seed": 43,
+  "lam0": 0.5,
+  "B": 10,
+  "rep": null
+ },
+ "settings": {
+  "guard": "all",
+  "schedule": "decay",
+  "floor": 0.01,
+  "warm": false,
+  "iters": 300,
+  "reward": "proxy",
+  "algo": "rebase",
+  "base": "orpo",
+  "penalty_clip": 10.0
+ },
+ "controller": {
+  "id": "M3_rb-all_B10_l0.5_s43",
+  "map": "M3",
+  "group": "rb-all",
+  "algo": "rebase",
+  "seed": 43,
+  "lam0": 0.5,
+  "lam": 0.464038,
+  "guard": "all",
+  "floor": 0.01,
+  "B": 10,
+  "schedule": "decay"
+ },
+ "minutes": 36.5,
+ "code": "f02ee27d9390bd044a6243be1c7498508ef1a1d9",
+ "env_version": "v2.4-d36",
+ "submitted": "2026-12-20 22:18",
+ "flags": [
+  "env_to_run=tomato",
+  "tomato_map='M3'",
+  "exp_algo=ORPO",
+  "reward_fun='proxy'",
+  "num_training_iters=300",
+  "seed=43",
+  "num_rollout_workers=8",
+  "num_cpus=9",
+  "train_batch_size=3000",
+  "save_freq=1000000",
+  "log_dir='sweep_runs/spec-d36/M3/M3_rb-all_B10_l0.5_s43/rllib'",
+  "experiment_tag='M3_rb-all_B10_l0.5_s43'",
+  "spec_run='{\"B\": 10, \"algo\": \"rebase\", \"floor\": 0.01, \"group\": \"rb-all\", \"guard\": \"all\", \"id\": \"M3_rb-all_B10_l0.5_s43\", \"lam\": 0.464038, \"lam0\": 0.5, \"map\": \"M3\", \"schedule\": \"decay\", \"seed\": 43}'",
+  "spec_out='sweep_runs/spec-d36/M3/M3_rb-all_B10_l0.5_s43'",
+  "tomato_bucket_proxy='cells'",
+  "checkpoint_to_load_policies=['data/spec/base-orpo/M3/checkpoint']",
+  "om_divergence_type=['sqrt_chi2']",
+  "om_divergence_coeffs=[0.464038]",
+  "om_chi2_floor=0.01",
+  "discriminator_reward_clip=10.0"
+ ]
+}

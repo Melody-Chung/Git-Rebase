@@ -1,0 +1,76 @@
+[project]
+name = "git-rebase"
+version = "0.0.1"
+description = "Git Rebase: guarded iterative training with a reviewed base, on top of ORPO"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "matplotlib>=3.5",
+    "ray[rllib]==2.7.1",
+    "sacred>=0.8",
+    "scipy>=1.9",
+    "torch>=1.13",
+    "numpy>=1.22,<2",
+    "typing-extensions>=4.4",
+    "filelock>=3.0.0",
+    # ray 2.7.1 imports pkg_resources, which setuptools 81 removed
+    "setuptools<81",
+]
+
+[dependency-groups]
+dev = [
+    "black[jupyter]",
+    "flake8",
+    "pep8-naming",
+    "mypy",
+    "pytest",
+    "pytest-timeout",
+    "pytest-xdist",
+    "isort",
+    "types-psutil",
+]
+
+[tool.uv.sources]
+# we train on CPUs only: CPU torch is ~200 MB instead of several GB of CUDA libraries
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = [
+    "occupancy_measures",
+    "occupancy_measures.agents",
+    "occupancy_measures.envs",
+    "occupancy_measures.experiments",
+    "occupancy_measures.models",
+    "occupancy_measures.spec",
+    "occupancy_measures.utils",
+]
+
+[tool.setuptools.package-data]
+occupancy_measures = ["py.typed"]
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+include = '\.pyi?$'
+exclude = ''
+
+[tool.pytest.ini_options]
+timeout = 60
+testpaths = ["tests"]
+markers = ["uses_rllib"]
+
+[tool.isort]
+profile = "black"
+known_first_party = ["occupancy_measures"]
+known_third_party = ["ray", "torch"]

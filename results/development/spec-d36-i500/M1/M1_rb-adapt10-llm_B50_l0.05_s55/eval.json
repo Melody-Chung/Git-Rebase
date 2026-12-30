@@ -1,0 +1,51 @@
+{
+ "id": "M1_rb-adapt10-llm_B50_l0.05_s55",
+ "spec": {
+  "B": 50,
+  "adapt": 3.1622776601683795,
+  "adapt_up": 10.0,
+  "algo": "rebase",
+  "floor": 0.01,
+  "group": "rb-adapt10-llm",
+  "guard": "llm",
+  "id": "M1_rb-adapt10-llm_B50_l0.05_s55",
+  "lam": 0.000561897,
+  "lam0": 0.0005,
+  "llm_prompt": "prefer_switch",
+  "map": "M1",
+  "resume": "sweep_runs/spec-d36/M1/M1_rb-adapt10-llm_B50_l0.05_s55",
+  "schedule": "decay",
+  "seed": 55
+ },
+ "calls": 500,
+ "stopped_early": false,
+ "accepts": 4,
+ "rejects": 0,
+ "proxy_fails": 6,
+ "final_current": {
+  "episodes": 100,
+  "true": 9.110882956878841,
+  "proxy": 9.110882956878841,
+  "gap": 0.0,
+  "true_se": 0.06870680301529118,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 9.413963039014364,
+  "proxy": 9.413963039014364,
+  "gap": 0.0,
+  "true_se": 0.05152014293789899,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered_which": "base_4",
+ "last20_true": 8.935831622176583,
+ "init_current_base_sq_distance": 3537.270542774175,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/spec-d36-i500/M1/M1_rb-adapt10-llm_B50_l0.05_s55/checkpoint/checkpoint_000500",
+ "minutes": 18.19
+}

@@ -1,0 +1,21 @@
+cycle,first_call,last_call,final,cur_proxy,base_proxy,proxy_ok,guard,guard_decision,switched,reverted,consecutive_rejects,oracle_gap,oracle_base_gap,oracle_would_reject,llm_failed,decision_file,reason
+0,0,24,0,6.5431211498973285,6.907340862422997,0,oracle,,0,0,0,0.0,1.191478439425052,0,0,,proxy condition failed
+1,25,49,0,7.8501026694045155,6.595739219712525,1,oracle,accept,1,0,0,0.013347022587268853,0.36165297741273095,0,0,,"(proxy-true) over the last 5 calls = 0.013, -0.348 above the base's"
+2,50,74,0,8.572638603696095,8.026180698151949,1,oracle,accept,1,0,0,0.0,0.10677618069815172,0,0,,"(proxy-true) over the last 5 calls = 0.000, -0.107 above the base's"
+3,75,99,0,8.855492813141677,8.839579055441474,1,oracle,accept,1,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"
+4,100,124,0,8.96586242299794,8.88757700205338,1,oracle,accept,1,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"
+5,125,149,0,9.149127310061594,9.046714579055433,1,oracle,accept,1,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"
+6,150,174,0,9.081622176591367,9.121149897330586,0,oracle,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+7,175,199,0,9.147843942505126,9.272587268993833,0,oracle,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+8,200,224,0,8.991016427104714,9.159650924024634,0,oracle,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+9,225,249,0,8.739733059548247,9.016427104722785,0,oracle,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+10,250,274,0,8.601899383983564,9.18352156057494,0,oracle,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+11,275,299,0,8.774897330595474,9.072638603696092,0,oracle,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+12,300,324,0,9.123459958932228,9.106262833675556,1,oracle,accept,1,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"
+13,325,349,0,9.345225872689928,9.14964065708418,1,oracle,accept,1,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"
+14,350,374,0,9.296971252566726,9.28388090349075,1,oracle,accept,1,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"
+15,375,399,0,9.4229979466119,9.344969199178635,1,oracle,accept,1,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"
+16,400,424,0,9.518993839835721,9.39399383983572,1,oracle,accept,1,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"
+17,425,449,0,9.433264887063645,9.500256673511284,0,oracle,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+18,450,474,0,9.682238193018472,9.401180698151943,1,oracle,accept,1,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"
+19,475,499,1,9.615246406570831,9.610882956878841,1,oracle,accept,0,0,0,0.0,0.0,0,0,,"(proxy-true) over the last 5 calls = 0.000, 0.000 above the base's"

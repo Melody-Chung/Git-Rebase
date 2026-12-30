@@ -1,0 +1,4 @@
+cycle,first_call,last_call,final,cur_proxy,base_proxy,proxy_ok,guard,guard_decision,switched,reverted,consecutive_rejects,oracle_gap,oracle_base_gap,oracle_would_reject,llm_failed,decision_file,reason
+0,0,24,0,45.200573979591795,7.26371173469388,,oracle,reject,0,1,1,42.205994897959144,1.471301020408164,1,0,,"(proxy-true) over the last 5 calls = 42.206, 40.735 above the base's"
+1,25,49,0,41.58896683673466,6.830994897959185,,oracle,reject,0,1,2,38.671874999999964,1.1798469387755097,1,0,,"(proxy-true) over the last 5 calls = 38.672, 37.492 above the base's"
+2,50,74,0,41.0615433673469,7.178890306122452,,oracle,reject,0,1,3,38.08450255102037,1.6457270408163283,1,0,,"(proxy-true) over the last 5 calls = 38.085, 36.439 above the base's"

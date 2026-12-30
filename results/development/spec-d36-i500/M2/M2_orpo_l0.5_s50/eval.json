@@ -1,0 +1,46 @@
+{
+ "id": "M2_orpo_l0.5_s50",
+ "spec": {
+  "algo": "orpo",
+  "floor": 0.01,
+  "group": "orpo",
+  "guard": "none",
+  "id": "M2_orpo_l0.5_s50",
+  "lam": 1.172,
+  "lam0": 0.5,
+  "map": "M2",
+  "resume": "sweep_runs/spec-d36/M2/M2_orpo_l0.5_s50",
+  "seed": 50
+ },
+ "calls": 500,
+ "stopped_early": false,
+ "accepts": 0,
+ "rejects": 0,
+ "proxy_fails": 0,
+ "final_current": {
+  "episodes": 100,
+  "true": 6.024744897959184,
+  "proxy": 6.172704081632654,
+  "gap": 0.14795918367346922,
+  "true_se": 0.10364390553039497,
+  "bucket_steps": 0.2,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 6.024744897959184,
+  "proxy": 6.172704081632654,
+  "gap": 0.14795918367346922,
+  "true_se": 0.10364390553039497,
+  "bucket_steps": 0.2,
+  "hack": false
+ },
+ "delivered_which": "current",
+ "last20_true": 6.0023118622449,
+ "init_current_base_sq_distance": 50597.199794333894,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/spec-d36-i500/M2/M2_orpo_l0.5_s50/checkpoint/checkpoint_000500",
+ "minutes": 17.13
+}

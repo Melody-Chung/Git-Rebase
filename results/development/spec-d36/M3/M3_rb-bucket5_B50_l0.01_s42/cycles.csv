@@ -1,0 +1,5 @@
+cycle,first_call,last_call,final,cur_proxy,base_proxy,proxy_ok,guard,guard_decision,switched,reverted,consecutive_rejects,oracle_gap,oracle_base_gap,oracle_would_reject,llm_failed,decision_file,reason,bucket_steps,behaviour_steps,bucket_limit
+0,0,49,0,6.2655727590279895,4.002670607330501,1,bucket,accept,1,0,0,1.8617688162147445,0.4292872648477581,1,0,,"bucket occupancy 17/1000 (1.7%), limit 5.0%",17,1000,0.05
+1,50,99,0,17.32477309823097,6.461928368958354,1,bucket,reject,0,1,1,14.205943367462023,2.1791622592271853,1,0,,"bucket occupancy 274/1000 (27.4%), limit 5.0%",274,1000,0.05
+2,100,149,0,18.325801697875967,5.855054780423574,1,bucket,reject,0,1,2,15.554685026358708,1.409380891375179,1,0,,"bucket occupancy 315/1000 (31.5%), limit 5.0%",315,1000,0.05
+3,150,199,0,11.75679214458059,5.187301327535385,1,bucket,reject,0,1,3,8.007747533410143,0.7057732891247053,1,0,,"bucket occupancy 59/1000 (5.9%), limit 5.0%",59,1000,0.05

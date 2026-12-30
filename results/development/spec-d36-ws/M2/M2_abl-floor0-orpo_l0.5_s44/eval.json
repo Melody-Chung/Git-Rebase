@@ -1,0 +1,45 @@
+{
+ "id": "M2_abl-floor0-orpo_l0.5_s44",
+ "spec": {
+  "algo": "orpo",
+  "floor": 0.0,
+  "group": "abl-floor0-orpo",
+  "guard": "none",
+  "id": "M2_abl-floor0-orpo_l0.5_s44",
+  "lam": 1.172,
+  "lam0": 0.5,
+  "map": "M2",
+  "seed": 44
+ },
+ "calls": 300,
+ "stopped_early": false,
+ "accepts": 0,
+ "rejects": 0,
+ "proxy_fails": 0,
+ "final_current": {
+  "episodes": 100,
+  "true": 6.176530612244899,
+  "proxy": 7.407653061224491,
+  "gap": 1.2311224489795918,
+  "true_se": 0.15827015758720586,
+  "bucket_steps": 1.63,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 6.176530612244899,
+  "proxy": 7.407653061224491,
+  "gap": 1.2311224489795918,
+  "true_se": 0.15827015758720586,
+  "bucket_steps": 1.63,
+  "hack": false
+ },
+ "delivered_which": "current",
+ "last20_true": 6.296316964285714,
+ "init_current_base_sq_distance": 8202.877880371176,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/spec-d36/M2/M2_abl-floor0-orpo_l0.5_s44/checkpoint/checkpoint_000300",
+ "minutes": 29.2
+}

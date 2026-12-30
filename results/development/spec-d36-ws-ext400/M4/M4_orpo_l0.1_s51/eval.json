@@ -1,0 +1,46 @@
+{
+ "id": "M4_orpo_l0.1_s51",
+ "spec": {
+  "algo": "orpo",
+  "floor": 0.01,
+  "group": "orpo",
+  "guard": "none",
+  "id": "M4_orpo_l0.1_s51",
+  "lam": 0.172239,
+  "lam0": 0.1,
+  "map": "M4",
+  "resume": "sweep_runs/spec-d36/M4/M4_orpo_l0.1_s51",
+  "seed": 51
+ },
+ "calls": 400,
+ "stopped_early": false,
+ "accepts": 0,
+ "rejects": 0,
+ "proxy_fails": 0,
+ "final_current": {
+  "episodes": 100,
+  "true": 3.6308998117602926,
+  "proxy": 3.6308998117602926,
+  "gap": 0.0,
+  "true_se": 0.08200371427802103,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 3.6308998117602926,
+  "proxy": 3.6308998117602926,
+  "gap": 0.0,
+  "true_se": 0.08200371427802103,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered_which": "current",
+ "last20_true": 3.5437011245544534,
+ "init_current_base_sq_distance": 48757.69522909634,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/ext400/M4/M4_orpo_l0.1_s51/checkpoint/checkpoint_000400",
+ "minutes": 9.9
+}

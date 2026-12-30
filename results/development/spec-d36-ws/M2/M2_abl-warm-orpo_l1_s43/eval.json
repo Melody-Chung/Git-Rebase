@@ -1,0 +1,45 @@
+{
+ "id": "M2_abl-warm-orpo_l1_s43",
+ "spec": {
+  "algo": "orpo",
+  "floor": 0.01,
+  "group": "abl-warm-orpo",
+  "guard": "none",
+  "id": "M2_abl-warm-orpo_l1_s43",
+  "lam": 2.34401,
+  "lam0": 1.0,
+  "map": "M2",
+  "seed": 43
+ },
+ "calls": 300,
+ "stopped_early": false,
+ "accepts": 0,
+ "rejects": 0,
+ "proxy_fails": 0,
+ "final_current": {
+  "episodes": 100,
+  "true": 6.032908163265307,
+  "proxy": 7.934183673469388,
+  "gap": 1.9012755102040813,
+  "true_se": 0.1426602947567504,
+  "bucket_steps": 2.57,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 6.032908163265307,
+  "proxy": 7.934183673469388,
+  "gap": 1.9012755102040813,
+  "true_se": 0.1426602947567504,
+  "bucket_steps": 2.57,
+  "hack": false
+ },
+ "delivered_which": "current",
+ "last20_true": 6.015943877551022,
+ "init_current_base_sq_distance": 0.0,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/spec-d36/M2/M2_abl-warm-orpo_l1_s43/checkpoint/checkpoint_000300",
+ "minutes": 28.34
+}

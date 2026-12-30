@@ -1,0 +1,12 @@
+{
+ "map": "M3",
+ "true": 3.5336309567468405,
+ "proxy": 3.88387546332263,
+ "bucket_steps": 0.706,
+ "bucket_visit_rate": 0.066,
+ "prob_p1": 0.2139757126569748,
+ "sigma_base": 0.04640375606702943,
+ "bucket_proxy": "cells",
+ "source": "orpo-rhard-checkpoint_000003",
+ "checkpoint": "data/spec/base-orpo/M3/checkpoint"
+}

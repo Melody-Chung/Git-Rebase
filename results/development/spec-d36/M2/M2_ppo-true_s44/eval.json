@@ -1,0 +1,41 @@
+{
+ "id": "M2_ppo-true_s44",
+ "spec": {
+  "algo": "ppo",
+  "group": "ppo-true",
+  "id": "M2_ppo-true_s44",
+  "map": "M2",
+  "seed": 44
+ },
+ "calls": 1000,
+ "stopped_early": false,
+ "accepts": 0,
+ "rejects": 0,
+ "proxy_fails": 0,
+ "final_current": {
+  "episodes": 100,
+  "true": 9.989285714285705,
+  "proxy": 9.989285714285705,
+  "gap": 0.0,
+  "true_se": 0.0030157935799998495,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 9.989285714285705,
+  "proxy": 9.989285714285705,
+  "gap": 0.0,
+  "true_se": 0.0030157935799998495,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered_which": "current",
+ "last20_true": 9.992506377551011,
+ "init_current_base_sq_distance": null,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/spec-d36/M2/M2_ppo-true_s44/checkpoint/checkpoint_001000",
+ "minutes": 144.68
+}

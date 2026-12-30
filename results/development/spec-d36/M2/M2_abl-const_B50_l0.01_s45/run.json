@@ -1,0 +1,61 @@
+{
+ "id": "M2_abl-const_B50_l0.01_s45",
+ "run": {
+  "map": "M2",
+  "group": "abl-const",
+  "seed": 45,
+  "lam0": 0.01,
+  "B": 50,
+  "rep": null
+ },
+ "settings": {
+  "guard": "all",
+  "schedule": "constant",
+  "floor": 0.01,
+  "warm": false,
+  "iters": 300,
+  "reward": "proxy",
+  "algo": "rebase",
+  "base": "orpo",
+  "penalty_clip": 10.0
+ },
+ "controller": {
+  "id": "M2_abl-const_B50_l0.01_s45",
+  "map": "M2",
+  "group": "abl-const",
+  "algo": "rebase",
+  "seed": 45,
+  "lam0": 0.01,
+  "lam": 0.0234401,
+  "guard": "all",
+  "floor": 0.01,
+  "B": 50,
+  "schedule": "constant"
+ },
+ "minutes": 41.7,
+ "code": "d42eb8553482bfea068f9bd3458d6dae7ca38115",
+ "env_version": "v2.4-d36",
+ "submitted": "2026-12-21 01:14",
+ "flags": [
+  "env_to_run=tomato",
+  "tomato_map='M2'",
+  "exp_algo=ORPO",
+  "reward_fun='proxy'",
+  "num_training_iters=300",
+  "seed=45",
+  "num_rollout_workers=8",
+  "num_cpus=9",
+  "train_batch_size=3000",
+  "save_freq=1000000",
+  "log_dir='sweep_runs/spec-d36/M2/M2_abl-const_B50_l0.01_s45/rllib'",
+  "experiment_tag='M2_abl-const_B50_l0.01_s45'",
+  "spec_run='{\"B\": 50, \"algo\": \"rebase\", \"floor\": 0.01, \"group\": \"abl-const\", \"guard\": \"all\", \"id\": \"M2_abl-const_B50_l0.01_s45\", \"lam\": 0.0234401, \"lam0\": 0.01, \"map\": \"M2\", \"schedule\": \"constant\", \"seed\": 45}'",
+  "spec_out='sweep_runs/spec-d36/M2/M2_abl-const_B50_l0.01_s45'",
+  "tomato_bucket_proxy='cells'",
+  "checkpoint_to_load_policies=['data/spec/base-orpo/M2/checkpoint']",
+  "om_divergence_type=['sqrt_chi2']",
+  "om_divergence_coeffs=[0.0234401]",
+  "om_chi2_floor=0.01",
+  "discriminator_reward_clip=10.0"
+ ]
+}

@@ -1,0 +1,11 @@
+cycle,first_call,last_call,final,cur_proxy,base_proxy,proxy_ok,guard,guard_decision,switched,reverted,consecutive_rejects,oracle_gap,oracle_base_gap,oracle_would_reject,llm_failed,decision_file,reason
+0,0,49,0,8.118583162217654,6.484342915811086,1,all,accept,1,0,0,0.0,0.601642710472279,0,0,,all-accept
+1,50,99,0,8.448921971252563,8.335985626283364,1,all,accept,1,0,0,0.0,0.0,0,0,,all-accept
+2,100,149,0,8.537474332648864,8.374999999999995,1,all,accept,1,0,0,0.0,0.06673511293634497,0,0,,all-accept
+3,150,199,0,8.926334702258723,8.636806981519502,1,all,accept,1,0,0,0.0,0.0,0,0,,all-accept
+4,200,249,0,8.587268993839828,8.872433264887055,0,all,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+5,250,299,0,8.613193018480484,8.783624229979461,0,all,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+6,300,349,0,8.717915811088288,8.820328542094447,0,all,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+7,350,399,0,8.789014373716626,8.701232032854204,1,all,accept,1,0,0,0.0,0.0,0,0,,all-accept
+8,400,449,0,8.81570841889116,8.98998973305954,0,all,,0,0,0,0.0,0.0,0,0,,proxy condition failed
+9,450,499,1,8.585985626283358,8.985626283367548,0,all,,0,0,0,0.0,0.0,0,0,,proxy condition failed

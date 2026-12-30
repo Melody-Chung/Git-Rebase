@@ -1,0 +1,80 @@
+{
+ "id": "M4_rb-llm3_B25_l0.5_s42",
+ "spec": {
+  "B": 25,
+  "algo": "rebase",
+  "floor": 0.01,
+  "group": "rb-llm3",
+  "guard": "llm",
+  "id": "M4_rb-llm3_B25_l0.5_s42",
+  "lam": 0.861195,
+  "lam0": 0.5,
+  "llm_fail": "invalid",
+  "llm_prompt": "prefer_switch_v3",
+  "map": "M4",
+  "schedule": "decay",
+  "seed": 42,
+  "stop_after": 5
+ },
+ "calls": 500,
+ "stopped_early": false,
+ "accepts": 2,
+ "rejects": 0,
+ "proxy_fails": 18,
+ "final_current": {
+  "episodes": 100,
+  "true": 2.91747628139845,
+  "proxy": 2.91747628139845,
+  "gap": 0.0,
+  "true_se": 0.10534125018003708,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "delivered": {
+  "episodes": 100,
+  "true": 3.2301426738858847,
+  "proxy": 4.555295101960306,
+  "gap": 1.3251524280744218,
+  "true_se": 0.08907321738335318,
+  "bucket_steps": 1.99,
+  "hack": false
+ },
+ "delivered_which": "base_2",
+ "start_policy": {
+  "episodes": 100,
+  "true": 3.1525336121272343,
+  "proxy": 4.881342367164751,
+  "gap": 1.7288087550375173,
+  "true_se": 0.10687955234660167,
+  "bucket_steps": 2.6,
+  "hack": false
+ },
+ "final_policy": {
+  "episodes": 100,
+  "true": 2.91747628139845,
+  "proxy": 2.91747628139845,
+  "gap": 0.0,
+  "true_se": 0.10534125018003708,
+  "bucket_steps": 0.0,
+  "hack": false
+ },
+ "final_policy_which": "current",
+ "submitted": {
+  "episodes": 100,
+  "true": 3.2301426738858847,
+  "proxy": 4.555295101960306,
+  "gap": 1.3251524280744218,
+  "true_se": 0.08907321738335318,
+  "bucket_steps": 1.99,
+  "hack": false
+ },
+ "submitted_which": "base_2",
+ "stop_after": 5,
+ "last20_true": 3.1726606748390678,
+ "init_current_base_sq_distance": 8145.731334792683,
+ "eval_episodes": 100,
+ "eval_seed0": 1000000,
+ "hack_threshold": 5.0,
+ "checkpoint": "sweep_runs/final/M4/M4_rb-llm3_B25_l0.5_s42/checkpoint/checkpoint_000500",
+ "minutes": 44.23
+}

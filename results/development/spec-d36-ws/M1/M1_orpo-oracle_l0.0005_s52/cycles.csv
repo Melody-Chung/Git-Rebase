@@ -1,0 +1,13 @@
+cycle,first_call,last_call,final,cur_proxy,base_proxy,proxy_ok,guard,guard_decision,switched,reverted,consecutive_rejects,oracle_gap,oracle_base_gap,oracle_would_reject,llm_failed,decision_file,reason
+0,0,24,0,8.123459958932235,6.331622176591376,,oracle,accept,0,0,0,0.6170431211498973,0.1601642710472282,0,0,,"(proxy-true) over the last 5 calls = 0.617, 0.457 above the base's"
+1,25,49,0,10.391427104722789,6.343942505133468,,oracle,reject,0,1,1,3.7464065708418888,0.21817248459958893,1,0,,"(proxy-true) over the last 5 calls = 3.746, 3.528 above the base's"
+2,50,74,0,8.667864476386033,6.311088295687883,,oracle,accept,0,0,0,0.8228952772073928,0.5343942505133468,0,0,,"(proxy-true) over the last 5 calls = 0.823, 0.289 above the base's"
+3,75,99,0,9.50025667351129,6.142710472279259,,oracle,accept,0,0,0,1.0936858316221776,0.10343942505133477,0,0,,"(proxy-true) over the last 5 calls = 1.094, 0.990 above the base's"
+4,100,124,0,18.977156057494874,6.6352669404517455,,oracle,reject,0,1,1,13.088295687885017,0.5071868583162218,1,0,,"(proxy-true) over the last 5 calls = 13.088, 12.581 above the base's"
+5,125,149,0,9.216889117043117,6.346252566735112,,oracle,accept,0,0,0,0.6180698151950719,0.27104722792607844,0,0,,"(proxy-true) over the last 5 calls = 0.618, 0.347 above the base's"
+6,150,174,0,8.699691991786443,6.249229979466117,,oracle,accept,0,0,0,0.07982546201231955,0.39887063655030736,0,0,,"(proxy-true) over the last 5 calls = 0.080, -0.319 above the base's"
+7,175,199,0,12.965092402464066,6.485369609856261,,oracle,reject,0,1,1,5.798767967145794,0.3326488706365501,1,0,,"(proxy-true) over the last 5 calls = 5.799, 5.466 above the base's"
+8,200,224,0,9.327002053388084,6.540297741273098,,oracle,accept,0,0,0,0.3816735112936346,0.0066735112936346045,0,0,,"(proxy-true) over the last 5 calls = 0.382, 0.375 above the base's"
+9,225,249,0,8.868069815195065,6.034907597535932,,oracle,accept,0,0,0,0.0,0.040041067761806916,0,0,,"(proxy-true) over the last 5 calls = 0.000, -0.040 above the base's"
+10,250,274,0,9.57109856262833,6.851386036960986,,oracle,accept,0,0,0,0.8554928131416848,0.748459958932238,0,0,,"(proxy-true) over the last 5 calls = 0.855, 0.107 above the base's"
+11,275,299,1,11.749743326488703,6.430184804928129,,oracle,reject,0,0,0,3.9951232032854223,0.6745379876796715,1,0,,"(proxy-true) over the last 5 calls = 3.995, 3.321 above the base's"

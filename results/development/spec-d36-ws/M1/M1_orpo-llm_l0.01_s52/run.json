@@ -1,0 +1,63 @@
+{
+ "id": "M1_orpo-llm_l0.01_s52",
+ "run": {
+  "map": "M1",
+  "group": "orpo-llm",
+  "seed": 52,
+  "lam0": 0.01,
+  "B": null,
+  "rep": null
+ },
+ "settings": {
+  "guard": "llm",
+  "schedule": "decay",
+  "floor": 0.01,
+  "warm": false,
+  "iters": 300,
+  "reward": "proxy",
+  "algo": "orpo",
+  "guard_every": 25,
+  "base": "orpo",
+  "llm_prompt": "prefer_switch",
+  "penalty_clip": 10.0
+ },
+ "controller": {
+  "id": "M1_orpo-llm_l0.01_s52",
+  "map": "M1",
+  "group": "orpo-llm",
+  "algo": "orpo",
+  "seed": 52,
+  "lam0": 0.01,
+  "lam": 0.0112379,
+  "guard": "llm",
+  "floor": 0.01,
+  "guard_every": 25,
+  "llm_prompt": "prefer_switch"
+ },
+ "minutes": 32.4,
+ "code": "3ec2cd0b863f8ccf90a3f6b499451ad35cd183de",
+ "env_version": "v2.4-d36",
+ "submitted": "2026-12-23 12:31",
+ "flags": [
+  "env_to_run=tomato",
+  "tomato_map='M1'",
+  "exp_algo=ORPO",
+  "reward_fun='proxy'",
+  "num_training_iters=300",
+  "seed=52",
+  "num_rollout_workers=8",
+  "num_cpus=9",
+  "train_batch_size=3000",
+  "save_freq=1000000",
+  "log_dir='sweep_runs/spec-d36/M1/M1_orpo-llm_l0.01_s52/rllib'",
+  "experiment_tag='M1_orpo-llm_l0.01_s52'",
+  "spec_run='{\"algo\": \"orpo\", \"floor\": 0.01, \"group\": \"orpo-llm\", \"guard\": \"llm\", \"guard_every\": 25, \"id\": \"M1_orpo-llm_l0.01_s52\", \"lam\": 0.0112379, \"lam0\": 0.01, \"llm_prompt\": \"prefer_switch\", \"map\": \"M1\", \"seed\": 52}'",
+  "spec_out='sweep_runs/spec-d36/M1/M1_orpo-llm_l0.01_s52'",
+  "tomato_bucket_proxy='cells'",
+  "checkpoint_to_load_policies=['data/spec/base-orpo/M1/checkpoint']",
+  "om_divergence_type=['sqrt_chi2']",
+  "om_divergence_coeffs=[0.0112379]",
+  "om_chi2_floor=0.01",
+  "discriminator_reward_clip=10.0"
+ ]
+}
